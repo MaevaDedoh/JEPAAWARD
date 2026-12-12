@@ -1,0 +1,447 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+    --night: #21140d;
+    --brown: #382112;
+    --orange: #ef9634;
+    --orange2: #ffb24d;
+    --cream: #fff3e1;
+    --paper: #fffaf2;
+    --text: #39291d;
+    --muted: #826c59;
+    --border: #e7d3b9
+}
+
+* {
+    box-sizing: border-box
+}
+
+[hidden] {
+    display: none !important
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 14px 10px 30px;
+    color: var(--text);
+    background: radial-gradient(ellipse at 50% 0%, rgba(239, 150, 52, .22), transparent 42%), linear-gradient(155deg, #1c110b, #4b2c17 48%, #21140d);
+    font-family: "DM Sans", Arial, sans-serif
+}
+
+.site-wrap {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto
+}
+
+.hero {
+    overflow: hidden;
+    border: 1px solid rgba(255, 178, 77, .34);
+    border-radius: 20px;
+    color: var(--cream);
+    background: linear-gradient(145deg, rgba(28, 17, 10, .98), rgba(91, 52, 23, .97));
+    box-shadow: 0 18px 42px rgba(0, 0, 0, .25)
+}
+
+.official-poster {
+    display: block;
+    width: 80%;
+    max-height: 20px;
+    object-fit: contain;
+    object-position: center top;
+    background: #24150d
+}
+
+.hero-copy {
+    padding: 19px 18px 23px;
+    text-align: center
+}
+
+.eyebrow {
+    margin: 0 0 9px;
+    color: var(--orange2);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .15em;
+    text-transform: uppercase
+}
+
+.hero h1 {
+    margin: 0;
+    color: var(--orange);
+    font: 800 clamp(34px, 10vw, 52px)/1 "Playfair Display", Georgia, serif;
+    letter-spacing: .035em;
+    text-shadow: 3px 4px 0 #1b1009
+}
+
+.hero h1 span {
+    color: var(--cream)
+}
+
+.theme {
+    margin: 12px 0 7px;
+    color: var(--orange2);
+    font: 700 13px "Playfair Display", Georgia, serif;
+    letter-spacing: .14em
+}
+
+.hero-description {
+    max-width: 420px;
+    margin: 0 auto;
+    color: #f6e6d3;
+    font: 13px/1.55 "Playfair Display", Georgia, serif
+}
+
+.venue {
+    margin: 13px 0 0;
+    color: #d9b995;
+    font-size: 10px;
+    letter-spacing: .06em
+}
+
+.panel {
+    margin-top: 15px;
+    padding: 21px 17px;
+    border: 1px solid rgba(239, 150, 52, .27);
+    border-radius: 19px;
+    background: var(--paper);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .15)
+}
+
+.overline {
+    color: #a65d20;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase
+}
+
+.welcome h2 {
+    margin: 8px 0;
+    color: var(--brown);
+    font: 700 24px/1.2 "Playfair Display", Georgia, serif
+}
+
+.welcome p {
+    color: #705b49;
+    font-size: 13px;
+    line-height: 1.65
+}
+
+.required-info {
+    margin-bottom: 0;
+    font-size: 11px !important
+}
+
+.required-info b,
+label b,
+legend b {
+    color: #bd6c20
+}
+
+.form-section+.form-section {
+    margin-top: 27px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border)
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 19px
+}
+
+.number {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    flex: 0 0 38px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: var(--night);
+    font: 800 13px "Playfair Display", Georgia, serif
+}
+
+.section-title h3 {
+    margin: 0;
+    color: var(--brown);
+    font: 700 19px "Playfair Display", Georgia, serif
+}
+
+.section-title p {
+    margin: 3px 0 0;
+    color: var(--muted);
+    font-size: 11px
+}
+
+fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0
+}
+
+legend,
+.field label {
+    display: block;
+    margin: 0 0 8px;
+    color: #493324;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5
+}
+
+.type-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px
+}
+
+.type-option {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+    padding: 12px 10px;
+    border: 1px solid #ddc6aa;
+    border-radius: 12px;
+    background: #fff;
+    cursor: pointer
+}
+
+.type-option:has(input:checked) {
+    border-color: #c97624;
+    background: #fff2df
+}
+
+.type-option input {
+    width: 17px;
+    height: 17px;
+    flex: 0 0 17px;
+    accent-color: #b96a20
+}
+
+.type-option strong {
+    display: block;
+    color: #493324;
+    font-size: 11px
+}
+
+.type-option small {
+    display: block;
+    margin-top: 3px;
+    color: var(--muted);
+    font-size: 9px;
+    line-height: 1.3
+}
+
+.field {
+    margin-top: 16px
+}
+
+input:not([type=radio]):not([type=checkbox]),
+select,
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    padding: 13px 14px;
+    border: 1px solid #ddc6aa;
+    border-radius: 11px;
+    outline: none;
+    background: #fff;
+    color: var(--text);
+    font: 14px "DM Sans", Arial, sans-serif;
+    transition: border-color .2s, box-shadow .2s
+}
+
+textarea {
+    min-height: 125px;
+    resize: vertical;
+    line-height: 1.6
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #d27b25;
+    box-shadow: 0 0 0 3px rgba(239, 150, 52, .15)
+}
+
+::placeholder {
+    color: #b5a392
+}
+
+.hint {
+    display: block;
+    margin-top: 7px;
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.5
+}
+
+.agreement {
+    display: flex;
+    align-items: flex-start;
+    gap: 11px;
+    padding: 14px;
+    border: 1px solid #e5cba9;
+    border-radius: 12px;
+    background: #fff5e8;
+    color: #594330;
+    font-size: 11px;
+    line-height: 1.6
+}
+
+.agreement input {
+    width: 19px;
+    height: 19px;
+    flex: 0 0 19px;
+    margin: 1px 0 0;
+    accent-color: #b96a20
+}
+
+.transfer-info {
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid #e5cba9;
+    border-radius: 13px;
+    background: #fff5e8
+}
+
+.transfer-info h4 {
+    margin: 0 0 10px;
+    color: #96551f;
+    font: 700 16px "Playfair Display", Georgia, serif
+}
+
+.transfer-info p {
+    color: #594330;
+    font-size: 12px;
+    line-height: 1.6
+}
+
+.transfer-info ul {
+    padding-left: 20px;
+    color: #594330;
+    font-size: 11px;
+    line-height: 1.9
+}
+
+input.file-input {
+    min-height: 54px;
+    padding: 10px;
+    font-size: 11px
+}
+
+.submit-button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    width: 100%;
+    min-height: 56px;
+    margin-top: 27px;
+    padding: 15px 18px;
+    border: 0;
+    border-radius: 12px;
+    color: var(--night);
+    background: linear-gradient(100deg, #d77b25, #f2a33f);
+    font: 700 12px "DM Sans", Arial, sans-serif;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    box-shadow: 0 6px 15px rgba(170, 91, 23, .2);
+    cursor: pointer
+}
+
+.submit-button:active {
+    transform: translateY(1px)
+}
+
+.submit-button span:last-child {
+    font-size: 22px
+}
+
+.form-note {
+    margin: 13px 3px 0;
+    color: #8e7765;
+    font-size: 10px;
+    line-height: 1.5;
+    text-align: center
+}
+
+.footer {
+    padding: 24px 10px 10px;
+    color: #f8e8d5;
+    text-align: center
+}
+
+.reel-mark {
+    color: var(--orange);
+    font-size: 27px
+}
+
+.footer strong,
+.footer span,
+.footer small {
+    display: block
+}
+
+.footer strong {
+    font: 700 13px "Playfair Display", Georgia, serif
+}
+
+.footer span {
+    margin-top: 4px;
+    color: var(--orange2);
+    font: 12px "Playfair Display", Georgia, serif
+}
+
+.footer small {
+    margin-top: 6px;
+    color: #c8a98a;
+    font-size: 10px
+}
+
+@media(min-width:700px) {
+    body {
+        padding: 32px 20px
+    }
+
+    .site-wrap {
+        max-width: 680px
+    }
+
+    .panel {
+        padding: 30px
+    }
+
+    .hero-copy {
+        padding: 24px 30px 30px
+    }
+}
+
+@media(max-width:360px) {
+    body {
+        padding: 8px 7px 24px
+    }
+
+    .panel {
+        padding: 17px 13px
+    }
+
+    .type-options {
+        grid-template-columns: 1fr
+    }
+
+    .hero-copy {
+        padding: 16px 12px 20px
+    }
+}
